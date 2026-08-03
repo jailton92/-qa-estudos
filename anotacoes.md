@@ -10,4 +10,4 @@ Ferramentas:
 - Resultado: 
 - GET realizado 
 - status code:200 ok 
-- Resposta JSON 
+- Resposta JSON
